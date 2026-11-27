@@ -1,0 +1,14 @@
+# Python cache and bytecode
+__pycache__/
+pycache/
+*.pyc
+*.pyo
+
+# Environment & secrets
+.env
+.env.local
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
