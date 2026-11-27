@@ -1,0 +1,20 @@
+============================================================
+System Report | Name: Archit Shukla | Roll No: 2601010043 | Date: 2026-11-27 17:56:54 UTC
+============================================================
+
+[CPU Information]
+  Model : 13th Gen Intel(R) Core(TM) i5-13450HX
+  Cores : 16 logical CPUs
+
+[Memory Usage]
+  Total: 7.6Gi | Used: 563Mi | Available: 7.1Gi
+
+[Top 3 Processes by CPU Usage]
+  USER       PID     %CPU   %MEM   COMMAND
+  archiex+   398     27.7   0.2    lolcat
+  root       1       13.5   0.1    systemd
+  archiex+   375     9.7    0.0    zsh
+
+============================================================
+Report generated successfully.
+============================================================
