@@ -4,7 +4,8 @@
 > **Student:** Archit Shukla (`2601010043`) | **Programme:** B.Tech CSE (Batch 2026–2030)  
 > **University:** K.R. Mangalam University, Gurugram  
 > **Live Portfolio (GitHub Pages):** https://surfingtheinanimatesenses.github.io/DeveloperPortfolio  
-> **GitHub:** https://github.com/surfingtheinanimatesenses | **LinkedIn:** https://www.linkedin.com/in/vedicvigilante
+> **GitHub:** https://github.com/surfingtheinanimatesenses | **LinkedIn:** https://www.linkedin.com/in/vedicvigilante  
+> **Coding Profiles:** [Codeforces (`archiearchuarchitt`)](https://codeforces.com/profile/archiearchuarchitt) | [LeetCode (`surfingtheinanimatesenses`)](https://leetcode.com/u/surfingtheinanimatesenses/) | [HackerRank (`zdarkxks`)](https://www.hackerrank.com/profile/zdarkxks)
 
 ---
 
