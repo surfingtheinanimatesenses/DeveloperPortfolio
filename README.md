@@ -57,3 +57,7 @@ DeveloperPortfolio/
 
 ### LinkedIn Profile
 ![LinkedIn Profile Screenshot](Screenshots/linkedin_profile.png)
+
+---
+
+<sub><em>"sad and happy at the same time tho because i did not write a single line of code💔"</em></sub>
